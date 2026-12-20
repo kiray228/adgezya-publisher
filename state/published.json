@@ -1095,16 +1095,16 @@
  "st_t_stroyploshchadka": {
   "instagram": {
    "status": "blocked",
-   "error": "HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"A92cDizLJTjUA5Bx8tHrJJ0\"}}",
-   "at": "2026-12-20T19:47+05:00"
+   "error": "HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AA9Wz17salrrJOOSUIu0r93\"}}",
+   "at": "2026-12-20T20:17+05:00"
   }
  },
  "reel_stroyploshchadka": {
   "instagram": {},
   "threads": {
    "status": "blocked",
-   "error": "HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AP1OERdSh_oXzk7yGEfKAFT\"}}",
-   "at": "2026-12-20T19:47+05:00"
+   "error": "HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"A4KdcghIlzpA_mWEMUGvb9z\"}}",
+   "at": "2026-12-20T20:17+05:00"
   }
  },
  "st_t_faq_biznes": {
