@@ -1095,67 +1095,67 @@
  "st_t_stroyploshchadka": {
   "instagram": {
    "status": "error",
-   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 00:45:49 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A48qrijEt-5ntQTxN3M8dj7\"}}",
-   "at": "2026-12-25T13:45+05:00",
-   "attempts": 1
+   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 01:15:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AHlMPzVIS5DTJrIjI2-le7X\"}}",
+   "at": "2026-12-25T14:15+05:00",
+   "attempts": 2
   }
  },
  "reel_stroyploshchadka": {
   "instagram": {
    "status": "error",
-   "attempts": 1,
-   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 00:45:49 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AWyTRReZx3qIw07zGCUwAc3\"}}",
-   "at": "2026-12-25T13:45+05:00"
+   "attempts": 2,
+   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 01:15:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A1faijjHlQFZvfqQOJBIo-H\"}}",
+   "at": "2026-12-25T14:15+05:00"
   },
   "threads": {
    "status": "error",
-   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:13 PST. The current time is Friday, 25-Dec-26 00:45:49 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AEXW63CPhCRLkcJfF3vYGdP\"}}",
-   "at": "2026-12-25T13:45+05:00",
-   "attempts": 1
+   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:13 PST. The current time is Friday, 25-Dec-26 01:15:52 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AT0GORxibHuiSW0_C9snZQj\"}}",
+   "at": "2026-12-25T14:15+05:00",
+   "attempts": 2
   }
  },
  "st_t_faq_biznes": {
   "instagram": {
    "status": "error",
-   "attempts": 1,
-   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 00:45:49 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ae6ljYwwoEPOuhNKWSWxIvw\"}}",
-   "at": "2026-12-25T13:45+05:00"
+   "attempts": 2,
+   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 01:15:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A5urXe0kIhCjNKSgsJe6Gc9\"}}",
+   "at": "2026-12-25T14:15+05:00"
   }
  },
  "reel_faq_biznes": {
   "instagram": {
    "status": "error",
-   "attempts": 1,
-   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 00:45:49 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ARsh1Cyohw6ujHfStLA4z8o\"}}",
-   "at": "2026-12-25T13:45+05:00"
+   "attempts": 2,
+   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 01:15:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AiWmhLOorqc2ajlLNZxJJhT\"}}",
+   "at": "2026-12-25T14:15+05:00"
   },
   "threads": {
    "status": "error",
-   "attempts": 1,
-   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:13 PST. The current time is Friday, 25-Dec-26 00:45:49 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ABNlCtQc3OZ9xMnluypBWZ9\"}}",
-   "at": "2026-12-25T13:45+05:00"
+   "attempts": 2,
+   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:13 PST. The current time is Friday, 25-Dec-26 01:15:53 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AdZNv8zGnjg15UcOpIIdNq_\"}}",
+   "at": "2026-12-25T14:15+05:00"
   }
  },
  "st_t_zima_zabor": {
   "instagram": {
    "status": "error",
-   "attempts": 1,
-   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 00:45:49 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AAXIPvwM9j0MzlITojEGiWY\"}}",
-   "at": "2026-12-25T13:45+05:00"
+   "attempts": 2,
+   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 01:15:53 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AJ471VaPxaXkhrfATdDTLjH\"}}",
+   "at": "2026-12-25T14:15+05:00"
   }
  },
  "reel_zima_zabor": {
   "instagram": {
    "status": "error",
-   "attempts": 1,
-   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 00:45:50 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A93rYc1EF6bZoLBzc4oCmK9\"}}",
-   "at": "2026-12-25T13:45+05:00"
+   "attempts": 2,
+   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:11 PST. The current time is Friday, 25-Dec-26 01:15:53 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AV0flNOUPQ2f3ax9k16234v\"}}",
+   "at": "2026-12-25T14:15+05:00"
   },
   "threads": {
    "status": "error",
-   "attempts": 1,
-   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:13 PST. The current time is Friday, 25-Dec-26 00:45:50 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Arbh0Lj-65daP0KA7EQBuNk\"}}",
-   "at": "2026-12-25T13:45+05:00"
+   "attempts": 2,
+   "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 25-Dec-26 00:40:13 PST. The current time is Friday, 25-Dec-26 01:15:53 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AR3q78bY5M4h1mXPxtADuSD\"}}",
+   "at": "2026-12-25T14:15+05:00"
   }
  }
 }
